@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {resolve,dirname} from 'node:path';
 import assert from 'node:assert/strict';
+import {validate,works} from './library.mjs';
 import {review} from './review.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -81,5 +82,7 @@ for(const val of Object.values(dtcg)){
     assert.equal('#'+Buffer.from(d.$value.components.map(n=>Math.round(n*255))).toString('hex').toUpperCase(),d.$value.hex);
   }
 }
+validate(works);
+assert.deepEqual(works.map(w=>'library/'+w.preview).sort(),inventory.filter(p=>p.startsWith('library/previews/')).sort());
 assert.deepEqual(review(json('evals/chart-layout.json')).errors,[]);
-console.log('Bison '+release.version+' · '+registry.length+' registered files · '+Object.keys(routes).length+' routes · '+pages.length+' source pages accounted for, including withheld sections.');
+console.log('Bison '+release.version+' · '+registry.length+' registered assets · '+works.length+' creative studies · '+Object.keys(routes).length+' routes · '+pages.length+' source pages accounted for, including withheld sections.');

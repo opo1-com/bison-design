@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350">
+ <defs>
+  <pattern id="ink" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+   <circle cx="2.5" cy="2.5" r="1.65" fill="#154734"/>
+  </pattern>
+  <pattern id="light" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+   <circle cx="2.5" cy="2.5" r="1.65" fill="white"/>
+  </pattern>
+  <path id="price" d="M0 270 L12 263 24 268 32 256 41 259 50 250 59 252 66 241 73 243 94 219 102 223 111 191 119 201 125 162 130 169 137 130 142 132 151 102 156 111 167 84 174 91 181 76 192 76 199 62 207 64 219 53 228 58 240 47 254 52 269 43 273 55 282 53 296 66 303 61 315 76 325 71 332 94 337 91 349 124 355 106 364 140 370 139 377 185 386 168 392 204 402 200 413 231 421 229 435 246 444 241 458 260 466 257 478 268 486 263 500 270"/>
+  <clipPath id="bell"><use href="#price"/></clipPath>
+ </defs>
+ <g fill="none" stroke="#67C08B" stroke-width="9">
+  <path d="M36 161L82 169M47 102L96 126M77 56L114 90M464 161L418 169M453 102L404 126M423 56L386 90"/>
+ </g>
+ <circle cx="250" cy="44" r="26" fill="none" stroke="#154734" stroke-width="13"/>
+ <circle cx="250" cy="269" r="58" fill="#154734"/>
+ <path d="M196 280q52 61 109 0a56 56 0 0 1-109 0" fill="#67C08B"/>
+ <path d="M196 280q52 61 109 0a56 56 0 0 1-109 0" fill="url(#ink)"/>
+ <use href="#price" fill="#DC6B2F"/>
+ <g clip-path="url(#bell)">
+  <path d="M264 30 C350 105 292 187 383 251 L489 251 497 15Z" fill="url(#ink)"/>
+  <path d="M236 46 Q152 97 169 163 Q127 122 236 46 M209 81 C168 131 209 177 135 225 Q160 193 163 162 Q169 105 209 81Z" fill="url(#light)"/>
+  <rect x="0" y="238" width="500" height="5" fill="#154734"/>
+  <rect x="0" y="252" width="500" height="14" fill="url(#ink)"/>
+ </g>
+ <use href="#price" fill="none" stroke="#154734" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M0 270H500" stroke="#154734" stroke-width="5"/>
+</svg>

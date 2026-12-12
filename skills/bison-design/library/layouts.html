@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading a range · Bison worksheet</title><link rel="stylesheet" href="../assets/bison.css">
+<style>
+*{box-sizing:border-box}
+body.bison{margin:0;background:var(--pale);font-size:1rem}
+header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5em;max-width:83rem;margin:auto;padding:1.25rem 4vw}
+button{font-weight:500;cursor:pointer;padding:.6em 1em;border:1px solid;color:inherit;background:transparent;min-height:44px}
+nav{display:flex;gap:.5em;flex-wrap:wrap}
+button[aria-pressed=true]{color:white;background:var(--canopy)}
+main{width:min(94%,52rem);margin:0 auto 3rem;container-type:inline-size}
+article{width:100%;aspect-ratio:210/297;font-size:2.48cqw;background:white;display:flex;flex-direction:column;overflow:hidden}
+article+article{margin-top:2rem}
+h1,h2,p{margin:0}
+h1,h2{font-size:9.2cqw;line-height:.99;letter-spacing:-.028em;text-wrap:balance}
+img.brand{width:10.2cqw;display:block}
+.cover{background:var(--canopy);color:white;justify-content:space-between}
+.cover div{padding:7cqw;display:flex;flex-direction:column;justify-content:space-between;flex:1}
+.cover h1{font-size:12cqw;max-width:8em}
+.cover span{margin-top:2.7cqw}
+.photo{width:100%;height:62cqw;object-fit:cover;object-position:67% 50%}
+.finding{padding:7cqw;justify-content:space-between}
+.finding p{text-wrap:pretty;max-width:49ch}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--canopy);text-align:right;padding:1.6cqw .6cqw;font-weight:400}
+td{font-size:4cqw;line-height:1.15}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td:last-child,th{font-weight:700}
+td:last-child,th:last-child{padding-right:0}
+td:nth-child(3){background:#c8e9d5;padding-right:1.4cqw}
+.Answer{display:flex;align-items:center;gap:5cqw}
+strong{display:block;font-size:9.2cqw;line-height:1;letter-spacing:-.03em}
+footer{display:flex;justify-content:space-between;align-items:center;gap:4cqw}
+footer span{max-width:68%}
+body.wide main{width:min(94%,80rem)}
+.wide article{aspect-ratio:16/9;font-size:1.88cqw}
+.wide .cover{flex-direction:row}
+.wide .cover div{padding:4.8cqw}
+.wide .cover h1{font-size:7.1cqw}
+.wide .photo{width:53%;height:100%;object-position:77% center}
+.wide img.brand{width:6.6cqw}
+.wide .finding{padding:3.8cqw 5cqw}
+.wide h2{font-size:4.5cqw}
+.wide td{font-size:2.7cqw}
+.wide td,.wide th{padding-block:.62cqw}
+.wide .finding p{max-width:78ch}
+.wide .Answer{gap:2.6cqw}
+.wide strong{font-size:4.5cqw}
+.wide footer{justify-content:start}
+.wide footer span{max-width:none}
+.wide .extra{display:none}
+@media print{
+ *{print-color-adjust:exact}body.bison{background:#fff}header{display:none}
+ body main,body.wide main{margin:0;width:100%;max-width:none}
+ article{break-inside:avoid;break-after:page}article:last-child{break-after:auto}article+article{margin:0}
+}
+</style><style id="paper">@page{size:A4;margin:0}</style>
+</head>
+<body class="bison">
+<header><nav aria-label="Format"><button id="page" aria-pressed="true">A4 report</button><button id="wide" aria-pressed="false">16:9 layouts</button></nav><button onclick="window.print()">Print or save PDF</button></header>
+<main><article class="cover"><div><img class="brand" alt="Bison Financial Solutions" src="../assets/logos/bison-white.svg">
+<section><h1>Reading<br>a range</h1><span>How far apart are the high and low?</span></section></div>
+<img src="stone.jpg" class="photo" alt="An orange pencil line bends under a glass magnifier."></article>
+<article class="finding">
+<h2>A lower low widens the range</h2>
+<p>All three periods end on the same day. Extending the window from 4 to 12 sessions brings an earlier low of 94 into view.</p>
+<table><thead><tr><th>Sessions</th><th>High</th><th>Low</th><th>Range in points</th></tr></thead>
+<tbody><tr><td>4</td><td>118</td><td>109</td><td>9</td></tr><tr><td>8</td><td>118</td><td>101</td><td>17</td></tr><tr><td>12</td><td>118</td><td>94</td><td>24</td></tr></tbody></table>
+<section class="Answer"><strong>15</strong><p>The range widens by 15 points because the low falls from 109 to 94. The high stays at 118.</p></section>
+<p class="extra">To find the range, subtract the low from the high. In the longest window, 118 minus 94 gives 24. The range alone tells you nothing about the closing price.</p>
+<footer><img class="brand" src="../assets/logos/bison-canopy.svg" alt="Bison Financial Solutions"><span>Fictional prices for a classroom exercise</span></footer>
+</article></main>
+<script>
+function mode(wide){
+ document.body.classList.toggle('wide',wide);
+ for(const id of ['page','wide'])document.getElementById(id).setAttribute('aria-pressed',(id==='wide')===wide);
+ document.getElementById('paper').textContent='@page{margin:0;size:'+(wide?'320mm 180mm':'A4')+'}';
+}
+mode(location.hash==='#wide');
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{location.hash=b.id;mode(b.id==='wide')});
+window.addEventListener('hashchange',()=>mode(location.hash==='#wide'));
+</script>
+</body></html>

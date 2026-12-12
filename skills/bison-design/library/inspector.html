@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Session inspector · Bison product concept</title>
+<link rel="stylesheet" href="../assets/bison.css">
+<style>
+*{box-sizing:border-box}body.bison{margin:0;font-size:1rem;font-variant-numeric:tabular-nums}
+header{background:var(--canopy);color:white}
+.wrap{width:min(86%,68rem);margin:auto}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:3rem;padding:2.7rem 0}
+header img{width:5rem}h1,h2,p{margin:0}
+h1{font-size:clamp(2.35rem,5vw,4.3rem);line-height:1.03;letter-spacing:-.028em}
+h2,summary{font-size:1.35rem;line-height:1.2;letter-spacing:-.01em;font-weight:700}
+main{padding:3rem 0}
+nav{display:flex;gap:.35rem;flex-wrap:wrap}
+button,select{cursor:pointer;border:1px solid var(--canopy);min-height:46px;background:white;padding:.55rem .95rem;color:var(--canopy);font:inherit;font-weight:500}
+button[aria-pressed=true],button:hover{background:var(--canopy);color:white}
+.filter{display:flex;align-items:end;gap:1.3rem;justify-content:space-between;flex-wrap:wrap;margin-bottom:2.2rem}
+.filter p{margin-top:.7rem}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:right;font-weight:500;padding:.95rem .5rem;border-bottom:1px solid #839d93;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+td:nth-child(4){font-weight:700}svg{display:block;width:100%;min-width:80px}
+th:nth-child(5),td:nth-child(5){padding-left:clamp(1rem,3vw,2.5rem)}td:nth-child(5){width:30%}th:nth-child(5){text-align:left}
+summary{cursor:pointer;padding:1.2rem 0}details p{max-width:66ch;margin-bottom:1rem}
+aside{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:var(--pale);padding:1.15rem 1.35rem;margin-top:2rem}
+select{margin-left:.5rem}
+#status{padding:3rem 0;border-block:1px solid var(--canopy)}#status p{margin:1em 0;max-width:50ch}
+#notice{margin-bottom:1rem}
+@media(max-width:660px){
+ .wrap{width:88%}header .wrap{gap:2rem;padding-block:1.6rem}header img{width:4.7rem}
+ main{padding:2rem 0}td,th{padding-inline:.25rem}th:nth-child(5),td:nth-child(5){display:none}
+ button{padding:.55rem .8rem}aside{padding:.8rem}select{margin:.3rem 0}
+}
+</style></head>
+<body class="bison">
+<header><div class="wrap"><img src="../assets/logos/bison-white.svg" alt="Bison Financial Solutions"><span>Interface concept<br>Fictional prices</span></div></header>
+<main class="wrap">
+<div class="filter"><div><h1>Session ranges</h1><p>Compare windows ending on the same day.</p></div>
+<nav aria-label="Order results"><button id="chron" aria-pressed="true">By duration</button><button id="largest" aria-pressed="false">Widest first</button></nav></div>
+<div id="result" aria-live="polite">
+<p id="notice" hidden>Some lows are missing. Those ranges remain unknown.</p>
+<table aria-label="Illustrative price ranges in points">
+<thead><tr><th>Days</th><th>High</th><th>Low</th><th>Range</th><th>94 to 118 points</th></tr></thead><tbody></tbody></table>
+<div id="status" hidden><h2 id="stateTitle"></h2><p id="detail"></p><button id="retry">Try again</button></div>
+</div>
+<details><summary>How to read the ranges</summary><p>Each line runs from the low to the high on the same scale. Subtract the low from the high to get the range in points. The widest range here covers 24 points, from 94 to 118.</p></details>
+<aside><label>Preview state <select id="scenario"><option value="ready">Complete</option><option value="loading">Loading</option><option value="partial">Missing low</option><option value="empty">No results</option><option value="error">Error</option></select></label><span>Local simulation. No live connection.</span></aside>
+</main>
+<script>
+const data=[[4,118,109],[8,118,101],[12,118,94]];
+const $=s=>document.querySelector(s);
+const states={loading:['Loading sessions…','Waiting for the selected prices.','Finish loading'],error:['Prices unavailable','Your sort order is saved. Try loading the sample again.','Try again'],empty:['No sessions to show','There are no prices in the selected period.','Show sample data']};
+let order=false;
+function update(){
+ const mode=$('#scenario').value,blocked=Object.hasOwn(states,mode);
+ $('#status').hidden=!blocked;$('table').hidden=blocked;$('#notice').hidden=mode!=='partial';
+ $('#chron').setAttribute('aria-pressed',!order);$('#largest').setAttribute('aria-pressed',order);
+ if(blocked){
+  const [title,msg,retry]=states[mode];
+  $('#stateTitle').textContent=title;$('#detail').textContent=msg;$('#retry').textContent=retry;
+  $('tbody').replaceChildren();return
+ }
+ const rows=data.map(([d,h,l])=>[d,h,mode==='partial'&&d===8?null:l]);
+ if(order)rows.sort((a,b)=>a[2]===null?1:b[2]===null?-1:(b[1]-b[2])-(a[1]-a[2]));
+ $('tbody').innerHTML=rows.map(([d,h,l])=>{
+ const pct=(l-94)/24*100;
+ return '<tr><td>'+d+'</td><td>'+h+'</td><td>'+(l??'n/a')+'</td><td>'+(l===null?'n/a':h-l)+'</td><td>'+(l===null?'Unavailable':'<svg aria-hidden="true" viewBox="0 0 260 20"><path d="M10 10H250" stroke="#c8e9d5" stroke-width="3"/><path d="M'+(10+pct*2.4)+' 10H250" stroke="#154734" stroke-width="4"/><circle cx="'+(10+pct*2.4)+'" cy="10" r="7" fill="#dc6b2f"/><rect x="244" y="4" width="12" height="12" fill="#154734"/></svg>')+'</td></tr>'
+ }).join('')
+}
+$('#largest').onclick=()=>{order=true;update()};$('#chron').onclick=()=>{order=false;update()};
+$('#scenario').onchange=update;$('#retry').onclick=()=>{$('#scenario').value='ready';update();$('#scenario').focus()};update();
+</script></body></html>

@@ -1,4 +1,4 @@
-# Verification record · 1.2.0
+# Verification record · 1.3.0
 
 The measurements below describe the distributed examples. They do not establish production approval, native-device coverage or marketing performance.
 
@@ -9,6 +9,12 @@ The measurements below describe the distributed examples. They do not establish 
 - The complete logo paths came from the supplied artwork. All five SVG variants use the same 24 paths and geometry, with PNG counterparts on transparent backgrounds. The packaged checks compare hashes, asset lists, coverage, color data, references and a declared placement.
 
 Run the [local checks](MAINTAIN.md) to test a checkout. The [agent scenarios](../skills/bison-design/evals/prompts.md) are manual acceptance prompts. A passing script does not establish that every agent can download the files, select a skill automatically, shape Persian correctly or make good creative choices. No native Figma import, hosted AI product compatibility matrix, screen reader audit or campaign lift is claimed.
+
+## Creative library
+
+- The local gallery was exercised in headless Chrome at 320, 390, 600, 768, 840, 1090, 1200 and 1440 CSS pixels. Tests opened all ten records, checked group counts, dismissed dialogs with Escape and exercised local shortlist persistence, export, import and an empty shortlist. Malformed input was rejected. Imported status fields left a concept unchanged. A clipboard stub checked that the copied brief omitted the review note.
+- Six new HTML studies were checked for horizontal overflow and broken images at seven widths between 320 and 1440. The session inspector was checked for sorting, an absent low, loading, empty results, an error and recovery. The motion study was played, paused and scrubbed. Social exports were checked at 1080 × 1350 and 1080 × 1920. Both A4 pages were printed and inspected. Widescreen layouts are editable HTML.
+- The review data stays in the current browser or the reviewer's export. The public sources contain no review history. Study approval requires a recorded decision and scope. Tests exercise that filter with fictional records. No production UI, photo shoot, native presentation file or live integration is claimed.
 
 ## The climb back and browser checks
 

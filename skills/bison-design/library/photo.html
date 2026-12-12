@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading stone · Bison photo study</title><link rel="stylesheet" href="../assets/bison.css">
+<style>
+*{box-sizing:border-box}body.bison{margin:0;color:white;background:var(--canopy);font-size:1rem}
+main{display:grid;grid-template-columns:35% 65%;min-height:100svh}
+section{padding:clamp(2.7rem,5vw,6rem);display:flex;flex-direction:column;justify-content:space-between;gap:3rem}
+section img{width:5rem}h1{font-size:clamp(2.7rem,5vw,7rem);letter-spacing:-.03em;line-height:1;margin:0}
+p{max-width:32ch}figure{margin:0;display:grid;place-items:center;background:var(--ink);min-height:44vh}
+figure img{display:block;max-height:100svh;width:100%;object-fit:cover;object-position:68% 50%}
+button{background:transparent;border:1px solid var(--sprout);padding:.55rem .9rem;cursor:pointer;min-height:46px}
+button[aria-pressed=true]{background:white;color:var(--canopy);border-color:white}nav{display:flex;flex-wrap:wrap;gap:.45rem}
+small{font-size:inherit;color:var(--sprout)}@media(max-width:850px){main{display:flex;flex-direction:column}section{gap:2.8rem}figure img{max-height:80vh}figure{min-height:0}p{max-width:48ch}}
+</style></head>
+<body class="bison"><main><section><img src="../assets/logos/bison-white.svg" alt="Bison Financial Solutions"><div><h1>Reading stone</h1>
+<p>Follow the orange line through the glass. Keep the bend and the edge of the lens in the frame.</p>
+<nav aria-label="Change crop"><button data-ratio="3/2" aria-pressed="true">Original</button><button data-ratio="16/9" aria-pressed="false">Wide</button><button data-ratio="4/5" aria-pressed="false">Portrait</button></nav></div>
+<small>AI-generated still life</small></section>
+<figure><img id="crop" src="stone.jpg" alt="Sunlight passes through a clear dome over an orange pencil line and square grid."></figure></main>
+<script>
+const shot=document.getElementById('crop');
+for(const b of document.querySelectorAll('button'))b.onclick=()=>{
+ document.querySelectorAll('button').forEach(c=>c.setAttribute('aria-pressed',c===b));
+ const [x,y]=b.dataset.ratio.split('/').map(Number);
+ shot.style.width='min(100%, '+(x/y*(matchMedia('(max-width:850px)').matches?80:100))+'svh)';
+ shot.style.aspectRatio=b.dataset.ratio;
+};
+document.querySelector('button').click();
+</script></body></html>

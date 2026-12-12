@@ -26,13 +26,17 @@ typography:
 
 # Bison Financial Solutions
 
-Public field guide, v1.2.0. Use this document when an agent can read only one link. Work within the user's brief. The [full skill](https://github.com/opo1-com/bison-design/blob/main/skills/bison-design/SKILL.md) has additional routes. If your environment cannot retrieve a file, say so and request the kit or exact asset. Do not invent a logo, custom font or product screenshot.
+Public field guide, v1.3.0. Use this document when an agent can read only one link. Work within the user's brief. The [full skill](https://github.com/opo1-com/bison-design/blob/main/skills/bison-design/SKILL.md) has additional routes. If your environment cannot retrieve a file, say so and request the kit or exact asset. Do not invent a logo, custom font or product screenshot.
 
 ## Overview
 
 Make one useful idea visible. Before designing a landing page or campaign, restate the reader's question and identify the evidence you can actually show. Consider three genuinely different compositions. Hold the facts constant. Change how the reader discovers the point. Use the strongest direction and adapt it to the requested placement.
 
 For instance, if the same high of 118 holds across three fictional periods, put the numbers in aligned rows in a PDF, let visitors change the window on the web or reveal the changing low across social frames. This is an exercise. For a new brief, begin with its own evidence. A real person, an observed process or a single annotated object may do the job better than a chart.
+
+## Choose a study by the reader's task
+
+After sketching, use the [creative library index](https://raw.githubusercontent.com/opo1-com/bison-design/main/skills/bison-design/references/library.md) and [source records](https://raw.githubusercontent.com/opo1-com/bison-design/main/skills/bison-design/library/works.js). Borrow a decision that serves this brief. A countable sequence helps compare quantities. A single changing input lets someone test an assumption. A shaded column can direct a reader to a change in a printed table. Change the composition when the story changes. All ten studies in this release are concepts for review. A shortlist, feedback or public download grants no approval. If asked for an approved reference, report the gap.
 
 ## How to make the design specific
 

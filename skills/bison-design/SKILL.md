@@ -2,7 +2,7 @@
 name: bison-design
 description: Create, redesign, write or review Bison Financial Solutions (Bison, BISON, بایسون) landing pages, product UI, PDF reports, decks, campaigns, ads, images, video, email, social and brand copy in English or Persian. Use for requests like “make a Bison landing page” and “a PDF for bison”. Skip unrelated wildlife, software or other companies.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Bison Financial Solutions
@@ -13,9 +13,11 @@ Start from the user's brief. Apply the identity to the requested format, even if
 
 1. Identify the reader, the action, the specific thing they need to understand and the evidence supplied. Keep unknown facts visible. Use clearly fictional data for an illustration. Never invent a service, testimonial, price, trading result, license, partnership or authorization.
 2. For visual work read [identity](references/identity.md). For words read [voice](references/voice.md). Use [Persian and bilingual guidance](references/persian.md) when relevant. Preserve other brands' identities in partnership work.
-3. Choose the closest route below. For a new campaign, landing page or cover, follow [studio practice](references/studio.md) and [art direction](references/art-direction.md). Compare with recent work when available. Sketch different silhouettes, including an alternative to the obvious split hero. Develop the hardest visual first and choose by what the audience can see and do at thumbnail and reading sizes. Reuse an approved concept for routine adaptations.
-4. Use the actual [assets](registry/assets.json), [tokens](assets/tokens.json) and [CSS](assets/bison.css). Start from a composition suited to this story. The [gallery](catalogue/index.html) and [chart study](assets/example.html) are working examples, never the required layout.
+3. Choose the closest route below. For a new campaign, landing page or cover, follow [studio practice](references/studio.md) and [art direction](references/art-direction.md). Compare with recent work when available. Sketch different silhouettes, including an alternative to the obvious split hero. Develop the hardest visual first and choose by what the audience can see and do at thumbnail and reading sizes. For routine adaptations, stay within the scope of any approved reference supplied.
+4. Use the actual [assets](registry/assets.json), [tokens](assets/tokens.json) and [CSS](assets/bison.css). Start from a composition suited to this story. After sketching, use the [creative library guide](references/library.md) to select a relevant mechanism from the [studies](library/index.html). Borrow one decision and develop a distinct composition. The [palette gallery](catalogue/index.html) shows the logo and colors.
 5. Inspect the actual output with the [review guide](references/review.md). For websites see [browser proof](references/proof.md). Fix the largest visible issue and check the new render against the first. Return the requested artifact, useful editable source, any material substitutions and checks actually run. Keep drafts local unless the user requests publication.
+
+For approved references, use `node scripts/library.mjs all --approved` or check [study records](library/works.js) for status and scope. If none qualify, say so. Shortlists and notes never grant approval. Every study in 1.3.0 remains a concept for review.
 
 ## Pick a route
 

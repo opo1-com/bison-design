@@ -20,6 +20,14 @@ The package script writes a reproducible uncompressed ZIP and SHA-256 file to `d
 4. Review renders at the target extremes and in the target languages. Record exact evidence and untested areas. If the gallery changes, capture the first three panels at 1440 CSS pixels wide as `docs/directions.png`. Reprint the synthetic A4 study if it changes. Do not treat a screenshot as a logo source.
 5. Update the release metadata, skill version, summary guide, README and change history together. Verify and run the tests from a clean checkout. Package twice and compare hashes. Inspect the unpacked folder and run its own verifier. Share a reviewed tag or commit for a fixed result. The main branch is the evolving reference.
 
+## Curate the creative library
+
+Maintain [the index](../skills/bison-design/library/works.js) as plain JSON inside its existing assignment. Give every study a stable ID, editable source paths, a 760 × 475 WebP preview, medium, routes, rationale, limitation and reusable brief. Keep new work at `concept`. Check that any visual labels or product states are accurate, update the [study guide](../skills/bison-design/references/library.md) and replace the gallery preview after review.
+
+Only an explicit owner decision for a specific version and use can promote a study. Keep evidence private. To record that decision, set `status` to `approved` and add an `approval` object with an ISO date in `date`, a non-identifying decision code in `decision`, a precise written `scope` and a nonempty subset of the study's `routes`. Use only the approved routes. Give materially revised work a new ID and start again at concept. Review the status tests, public counts and descriptions when creating a new release. Never commit browser exports or reviewer names.
+
+Run `node skills/bison-design/scripts/library.mjs all --approved` to inspect the decisions. An empty list means no approved matches. The checker validates structure and local references. A human must verify the decision and scope against the actual work.
+
 ## Review limits
 
 The geometry checker expects a canvas in CSS pixels, a logo rectangle and occupied rectangles as left, top, width and height. It checks conservative clear space, the supported mark/background pair, color contrast for declared text samples, type levels and repeated concept descriptions. It cannot detect missing objects, assess a photograph or authenticate approval. Compare declarations with the actual export. The sample record describes only the first gallery panel.

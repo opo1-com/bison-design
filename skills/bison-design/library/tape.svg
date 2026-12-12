@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="paper-title">
+<title id="paper-title">A torn paper roll interrupts a printed line</title>
+<defs>
+ <pattern id="cut" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M0 0 V7" stroke="#154734" stroke-width="3"/></pattern>
+ <pattern id="dot" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle r="2.1" cx="4.5" cy="4.5" fill="#154734"/></pattern>
+ <pattern id="light" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><path d="M0 0 V7" stroke="#fff" stroke-width="2"/></pattern>
+ <g id="coil" fill="none" stroke="#154734" stroke-width="1.9">
+ <circle r="73"/>
+ <circle r="77"/>
+ <circle r="81"/>
+ <circle r="85"/>
+ <circle r="89"/>
+ <circle r="93"/>
+ <circle r="97"/>
+ <circle r="101"/>
+ <circle r="105"/>
+ <circle r="109"/>
+ <circle r="113"/>
+ <circle r="117"/>
+ <circle r="121"/>
+ <circle r="125"/>
+ <circle r="129"/>
+ <circle r="133"/>
+ <circle r="137"/>
+ <circle r="141"/>
+ <circle r="145"/>
+ <circle r="149"/>
+ <circle r="153"/>
+ <circle r="157"/>
+ <circle r="161"/>
+ <circle r="165"/>
+ <circle r="169"/>
+ <circle r="173"/>
+ </g>
+ <g id="gap" stroke="#154734" stroke-width="7" fill="none">
+ <path d="M617 344l-4 -64 M660 344l32 -89 M701 365l56 -54"/>
+ </g>
+</defs>
+<path fill="#DC6B2F" d="M0 0h1200v800H0z"/>
+<path d="M74 585L304 486 455 482 796 618 600 708 435 661 311 661Z M708 701l218-108 180-50-65 79-199 96Z" fill="url(#dot)"/>
+<g stroke="#154734" stroke-width="6" stroke-linejoin="round">
+<path fill="#154734" d="M110 339L263 213C415 85 527 252 484 410Q466 479 404 532L274 638Z"/>
+<path fill="url(#light)" d="M110 339L263 213C415 85 527 252 484 410Q466 479 404 532L274 638Z"/>
+<g transform="translate(215 460) skewY(-8) scale(.83 1.07)">
+ <circle r="181" fill="#fff"/>
+ <use href="#coil" stroke-width="1.85"/>
+ <circle r="69" fill="#154734"/>
+ <path d="M-12 68Q84 29 40-54A69 69 0 0 1-12 68Z" fill="#67C08B"/>
+</g>
+<path d="M148 299C271 197 360 299 400 430S501 596 587 614L569 572 596 580 586 545 608 545 593 505 610 497 602 464 631 466 609 429 628 411C540 376 553 197 427 159Q374 139 318 173Z" fill="#fff"/>
+<path d="M354 329Q384 373 400 430Q454 603 587 614L574 583C450 536 472 373 456 329Z" fill="url(#dot)" stroke="none"/>
+<path d="M705 636C808 694 958 593 1027 494Q1116 366 1059 250L891 302Q927 443 724 453L739 477 725 484 748 523 720 521 730 550 702 551 719 586 699 598Z" fill="#fff"/>
+<path d="M880 640Q1008 578 1050 449C1073 371 1034 326 976 309L891 302C1177 100 1176 442 1054 552Q984 615 880 640Z" fill="#154734"/>
+<path d="M992 311C1144 181 1180 457 983 590C1110 436 1046 333 992 311Z" fill="url(#light)" stroke="none"/>
+<path d="M728 454Q915 450 892 304L983 324Q1026 416 908 454Q841 481 728 475Z" fill="url(#cut)" stroke="none"/>
+</g>
+<g fill="none" stroke="#154734">
+<path d="M188 269C304 171 375 301 408 372S482 561 581 581M263 212C374 142 437 263 473 348S545 472 603 492M718 612C890 653 1035 460 1031 384M732 480C844 502 965 469 983 374" stroke-width="8" stroke-linecap="round" stroke-dasharray="1 19"/>
+<path d="M225 241L260 227 278 238 310 219 322 239 354 245 367 277 403 282 410 319 430 321 434 366 459 352 474 396 488 400 516 465 527 460 553 505 583 515 598 536 M722 545L763 535 793 557 834 534 869 545 912 494 931 499 968 443 976 459 1002 394" stroke-width="10" stroke-linejoin="round"/>
+<path d="M595 673l-20 43m69-53 7 73m35-74 25 34" stroke-width="7"/>
+</g>
+<use href="#gap"/>
+</svg>

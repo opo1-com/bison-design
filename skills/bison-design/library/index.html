@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bison · Creative library</title>
+<link rel="stylesheet" href="../assets/bison.css">
+<link rel="stylesheet" href="library.css">
+</head>
+<body class="bison">
+<a href="#work" class="skip">Skip to studies</a>
+<header>
+<div class="mast">
+<img class="brand" alt="Bison Financial Solutions" src="../assets/logos/bison-white.svg" width="207" height="213">
+<span class="edition">For review</span>
+</div>
+<div class="opening">
+<h1>Creative<br>library.</h1>
+<p id="summary">Explore the studies, shortlist a direction and keep notes for your next brief.</p>
+</div>
+<button class="feature" id="feature" aria-label="Inspect Paper break">
+<img src="tape.svg" alt="A torn paper roll interrupts a printed trace.">
+<span>Paper break <span aria-hidden="true">↗</span></span>
+</button>
+</header>
+<main id="work">
+<div class="menu">
+<nav aria-label="Filter studies" id="filters"></nav>
+<div class="tools">
+<button id="saved" aria-pressed="false">Shortlist <span id="count">0</span></button>
+<button id="review">Review notes</button>
+</div></div>
+<p class="sr" id="live" role="status"></p>
+<div class="grid" id="grid"></div>
+<div id="empty" hidden><h2>Your shortlist is empty.</h2><p>Use the bookmark on any study to save it here.</p><button class="solid" id="reset">Browse all studies</button></div>
+<noscript>Enable JavaScript to review the studies, or open the individual HTML files in this folder.</noscript>
+</main>
+<footer><span id="totals"></span><span>Shortlisting a study leaves its approval status unchanged.</span></footer>
+<dialog id="detail" aria-labelledby="title">
+<div class="bar"><span id="type"></span><button class="dismiss" aria-label="Close study">Close ×</button></div>
+<div class="columns"><div class="visual">
+<a id="hero" target="_blank" rel="noopener"><img id="full" alt=""></a>
+<a id="launch" class="solid" target="_blank" rel="noopener">Open study ↗</a>
+<div id="files"></div>
+<p class="kit">Keep the shared fonts, logo and CSS with the source. <a href="https://github.com/opo1-com/bison-design/archive/refs/heads/main.zip">Download the full kit</a></p>
+</div>
+<div class="words">
+<h2 id="title"></h2><p id="lead"></p>
+<h3>What to borrow</h3><p id="why"></p>
+<h3>Where to be careful</h3><p id="limit"></p>
+<label for="note">Your review note</label><textarea id="note" maxlength="1400" rows="3" placeholder="What would you keep or change?"></textarea>
+<div class="actions"><button id="add">Shortlist</button><button id="copy">Copy design brief</button></div>
+<p class="feedback" id="feedback" aria-live="polite"></p>
+<textarea aria-label="Brief to copy" id="manual" rows="6" readonly hidden></textarea>
+</div></div>
+</dialog>
+<dialog id="book" aria-labelledby="notesTitle">
+<div class="bar"><h2 id="notesTitle">Review notes</h2><button class="dismiss" aria-label="Close review notes">Close ×</button></div>
+<div class="notes"><p id="local"></p><div id="list"></div>
+<div class="actions"><button id="export" class="solid">Export notes</button><button id="import">Load notes</button></div>
+<input type="file" id="file" accept="application/json,.json" hidden>
+<p id="notice" role="status"></p></div>
+</dialog>
+<script src="works.js"></script>
+<script src="library.js"></script>
+</body></html>
