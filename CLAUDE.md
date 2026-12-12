@@ -1,0 +1,1 @@
+For Bison brand work, read [skills/bison-design/SKILL.md](skills/bison-design/SKILL.md) and the references for the requested format. Use actual assets and the project brief. Inspect the rendered result. For work on the kit itself follow [AGENTS.md](AGENTS.md). An installed copy is optional.

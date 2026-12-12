@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read the range | Bison Financial Solutions</title>
+<link rel="stylesheet" href="bison.css">
+<noscript><style>.controls,.print,figure,.result,table{display:none!important}</style></noscript>
+<style>
+* { box-sizing: border-box; }
+body, figure, h1, h2, p { margin: 0; }
+button { background: none; border: 0; cursor: pointer; padding: 0; }
+.bison { --bison-title: clamp(4rem,7.6vw,8.25rem); --bison-copy: clamp(1.125rem,1.4vw,1.5rem); --bison-label: 1rem; }
+.wrap { width: min(86%, 88rem); margin: 0 auto; }
+header, .print, .controls, .caption { display: flex; align-items: center; justify-content: space-between; }
+header { --bison-logo-width: 4.6rem; }
+header img { margin-inline-start: calc(-.5 * var(--bison-logo-width)); }
+.print { color: white; gap: 12px; min-height: 44px; }
+.print:hover { text-decoration: underline; text-underline-offset: 5px; }
+.print svg { width: 22px; height: 22px; }
+.hero { display: grid; grid-template-columns: 42% 52%; justify-content: space-between; align-items: center; padding: clamp(2rem,5.3vw,6rem) 0 clamp(4.5rem,7.6vw,8rem); }
+.marker { display: flex; align-items: center; gap: 14px; }
+.marker::before { content: ""; width: 11px; height: 30px; background: linear-gradient(currentColor,currentColor) center / 1px 100% no-repeat, linear-gradient(currentColor,currentColor) 0 6px / 100% 14px no-repeat; color: var(--terracotta); }
+h1.bison-heading { margin: 22px 0 26px; }
+.lead { max-width: 34ch; }
+.controls { gap: clamp(.8rem, 2vw, 2rem); justify-content: flex-start; margin-top: 28px; }
+.controls button { min-height: 48px; border-bottom: 4px solid transparent; color: white; white-space: nowrap; }
+.controls button[aria-pressed=true] { border-color: var(--terracotta); }
+.controls button:hover { color: var(--sprout); }
+figure { align-self: center; }
+.plot { height: clamp(245px,23vw,370px); position: relative; margin: 18px 3.4rem 35px 0; }
+.plot::before { content:""; position:absolute; inset: 0; background: repeating-linear-gradient(to bottom, #ffffff35 0 1px, transparent 1px 25%); border-bottom: 1px solid #ffffff35; }
+.bars { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(12,minmax(0,1fr)); gap: 3%; padding: 0 1%; }
+.session { position: relative; }
+.bar { position: absolute; width: 100%; background: var(--sprout); border-radius: 3px; bottom: var(--base); height: var(--height); }
+.session.off .bar { background: transparent; border: 1px solid #ffffff90; }
+.guide { position: absolute; right: 0; left: 0; border-top: 2px dashed var(--terracotta); }
+.guide span { position: absolute; inset-inline-start: calc(100% + 12px); top: -1px; transform: translateY(-50%); color: white; font-weight: 700; }
+.axis { position: absolute; top: calc(100% + 5px); width: 100%; text-align: center; }
+.caption { gap: 8px; padding-top: 12px; }
+.caption span:last-child { color: var(--sprout); }
+.result .wrap { display: grid; grid-template-columns: 42% 52%; justify-content: space-between; align-items: center; padding-block: clamp(2.5rem,4.8vw,5rem); }
+.result strong { font: inherit; font-weight: 700; }
+.result .bison-heading { white-space: nowrap; }
+.result p { max-width: 44ch; }
+.details { padding-block: 4rem; }
+.details h2 { font-weight: 700; }
+table { border-collapse: collapse; width: 100%; margin-top: 1.6rem; }
+th, td { text-align: right; font-weight: 400; padding: .85rem 0; border-bottom: 1px solid #839d93; }
+th, td:last-child { font-weight: 700; }
+th:first-child, td:first-child { text-align: left; }
+tr.chosen { background: #c8e9d5; }
+td:first-child,th:first-child { padding-left: 12px; }
+td:last-child,th:last-child { padding-right: 12px; }
+.note { margin-top: 1.75rem; max-width: 69ch; }
+.print-only { display: none; }
+@media screen and (max-width: 900px) {
+  .bison { --bison-title: clamp(3.35rem,10.7vw,5.5rem); --bison-label: clamp(.875rem,3.9vw,1rem); }
+  .wrap { width: 87%; }
+  header { --bison-logo-width: 4rem; }
+  .hero, .result .wrap { grid-template-columns: 100%; }
+  .hero { padding: 1.2rem 0 2.8rem; gap: 2.1rem; }
+  h1.bison-heading { margin: 12px 0 18px; }
+  h1 br { display: none; }
+  .lead { max-width: 46ch; }
+  .controls { margin-top: 1rem; gap: clamp(.9rem,5vw,2rem); }
+  .plot { height: clamp(174px, 48vw, 298px); margin-right: 2.6rem; margin-bottom: 24px; }
+  .bars { gap: 2.4%; }
+  .result .wrap { gap: 1rem; padding-block: 2.25rem; }
+  .details { padding-block: 2.75rem; }
+  .caption { flex-wrap:wrap; }
+}
+@media screen and (max-width: 500px) {
+  header img.bison-lockup { margin-left: -2rem; }
+  h1 br { display: initial; }
+  .bison { --bison-title: clamp(3.4rem,16vw,5rem); }
+  td, th { padding-inline: 4px; }
+  td:first-child, th:first-child { padding-left: 6px; }
+  td:last-child, th:last-child { padding-right: 6px; }
+}
+@media screen and (max-width: 425px) {
+  .session:nth-child(odd) .axis { display:none; }
+}
+@page { size: A4; margin: 0; }
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .bison { --bison-title: 43pt; --bison-copy: 12pt; --bison-label: 10.5pt; }
+  header { --bison-logo-width: 18mm; }
+  .wrap { width: 84%; }
+  .print, .controls { display: none; }
+  .print-only { display: block; }
+  .hero { display: block; padding: 2mm 0 8mm; }
+  h1 br { display: none; }
+  h1.bison-heading { margin: 2mm 0 3mm; }
+  .lead { max-width: none; }
+  .plot { height: 52mm; margin: 8mm 12mm 7mm 0; }
+  .caption { padding-top: 2mm; }
+  .result .wrap { padding-block: 7mm; }
+  .details { padding-block: 8mm 0; }
+  .details table { margin-top: 4mm; }
+  .details td, .details th { padding-block: 2.6mm; }
+  .note { margin-top: 5mm; max-width: none; }
+}
+</style>
+</head>
+<body class="bison">
+<main>
+<section class="bison-on-green">
+<div class="wrap">
+<header>
+<img class="bison-lockup" src="logos/bison-white.svg" alt="Bison Financial Solutions">
+<button class="print bison-label" onclick="window.print()">Print study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8V3h12v5M6 17H2V8h20v9h-4M6 13h12v8H6zM17 10.5h2"/></svg></button>
+<p class="print-only bison-label">Market education</p>
+</header>
+<div class="hero">
+<div>
+<div class="marker bison-label">Chart study &nbsp; / &nbsp; 01</div>
+<h1 class="bison-heading">Read the <br>range.</h1>
+<p class="lead bison-copy">How does the price range change over 4, 8 and 12 sessions?</p>
+<div class="controls" role="group" aria-label="Include the most recent sessions">
+<button class="bison-label" aria-pressed="false" data-n="4">4 sessions</button>
+<button class="bison-label" aria-pressed="false" data-n="8">8 sessions</button>
+<button class="bison-label" aria-pressed="true" data-n="12">12 sessions</button>
+</div>
+</div>
+<figure class="bison-label bison-figures">
+<div class="plot" role="img" id="chart">
+<div class="bars" aria-hidden="true"></div>
+<div class="guide" id="high"><span></span></div>
+<div class="guide" id="low"><span></span></div>
+</div>
+<figcaption class="caption"><span>High and low by session</span><span>Fictional prices</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section class="result bison-on-orange" aria-live="polite" aria-atomic="true">
+<div class="wrap">
+<h2 class="bison-heading bison-figures" id="range"></h2>
+<p class="bison-copy" id="explanation"></p>
+</div>
+</section>
+<section class="wrap details">
+<h2 class="bison-copy">Compare the three time windows</h2>
+<noscript><p>Fictional study. In 4 sessions the low was 109 and the range was 9. In 8 sessions the low was 101 and the range was 17. In 12 sessions the low was 94 and the range was 24. Each range equals 118 minus the low.</p></noscript>
+<table class="bison-figures bison-label">
+<thead><tr><th scope="col">Period</th><th scope="col">High</th><th scope="col">Low</th><th scope="col">Range</th></tr></thead>
+<tbody></tbody>
+</table>
+<p class="note bison-copy">Each bar spans one session’s low and high. The high stays at 118 across all three windows. Earlier lows explain the wider range.</p>
+</section>
+</main>
+<script>
+const sessions = [[100,105],[94,101],[98,105],[103,109],[108,112],[106,110],[101,107],[104,111],[109,115],[113,118],[111,116],[110,114]];
+const summary = n => {
+  const windowData = sessions.slice(-n);
+  const high = Math.max(...windowData.map(d => d[1]));
+  const low = Math.min(...windowData.map(d => d[0]));
+  return {high,low,range:high-low};
+};
+const buttons = [...document.querySelectorAll('[data-n]')];
+const bars = document.querySelector('.bars');
+const percent = p => (p-92)/28*100;
+sessions.forEach(([lo,hi],i)=>{
+  const bar=document.createElement('div');
+  bar.className='session';
+  bar.innerHTML='<div class="bar" style="--base:'+percent(lo)+'%;--height:'+((hi-lo)/28*100)+'%"></div><span class="axis">'+(i+1)+'</span>';
+  bars.append(bar);
+});
+function select(n) {
+  const {high,low,range} = summary(n);
+  for (const button of buttons) button.setAttribute('aria-pressed',Number(button.dataset.n)===n);
+  [...bars.children].forEach((b,i)=>b.classList.toggle('off',i<sessions.length-n));
+  for (const [id,value] of [['high',high],['low',low]]) {
+    const guide=document.getElementById(id);
+    guide.style.bottom=percent(value)+'%';
+    guide.firstChild.textContent=value;
+  }
+  document.querySelector('#chart').setAttribute('aria-label','Last '+n+' sessions. '+sessions.slice(-n).map(([l,h],i)=>'Session '+(sessions.length-n+i+1)+', low '+l+', high '+h).join('. ')+'.');
+  document.querySelector('#range').textContent=range+' points';
+  document.querySelector('#explanation').innerHTML='Across the last '+n+' sessions, the high was <strong>'+high+'</strong> and the low was <strong>'+low+'</strong>. Subtract the low from the high to find the range.';
+  document.querySelectorAll('tbody tr').forEach(row=>row.classList.toggle('chosen',+row.dataset.period===n));
+}
+for(const button of buttons) {
+  const n=Number(button.dataset.n);
+  const {high,low,range}=summary(n);
+  const row=document.querySelector('tbody').insertRow();
+  row.dataset.period=n;
+  for(const value of ['Last '+n+' sessions',high,low,range]) row.insertCell().textContent=value;
+  button.onclick=()=>select(n);
+}
+select(12);
+</script>
+</body>
+</html>

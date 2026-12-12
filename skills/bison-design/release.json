@@ -1,0 +1,16 @@
+{
+  "name": "bison-design",
+  "version": "1.1.0",
+  "date": "2026-12-12",
+  "brand": "Bison Financial Solutions",
+  "source": "Brandbook Volume 01, November 2026",
+  "sourcePages": 58,
+  "scope": "Brand execution for authorized projects",
+  "limits": [
+    "No full Peyda font supplied",
+    "No approved product library or Figma variables supplied",
+    "Examples use synthetic data",
+    "Original PDF held separately"
+  ],
+  "edition": "public"
+}

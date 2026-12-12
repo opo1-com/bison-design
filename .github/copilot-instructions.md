@@ -1,0 +1,1 @@
+For Bison design work read skills/bison-design/SKILL.md and its relevant routes. Use original lockups and real typefaces. Retain data qualifications. For kit edits see AGENTS.md and docs/MAINTAIN.md. Keep private source materials and credentials out of this public repository.

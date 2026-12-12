@@ -1,0 +1,189 @@
+{
+  "edition": "public",
+  "items": [
+    {
+      "id": "bison-black.png",
+      "path": "assets/logos/bison-black.png",
+      "role": "lockup",
+      "bytes": 79321,
+      "sha256": "e5fcf1ba7704c9d1a41769c73344d785d8de4dd63abcf88f3f246298664217d5",
+      "fill": "#221F1F",
+      "backgrounds": [
+        "#FFFFFF"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "bison-black.svg",
+      "path": "assets/logos/bison-black.svg",
+      "role": "lockup",
+      "bytes": 21143,
+      "sha256": "af2fa9dc1a3301a430da46f0dd9e57d358ccd70409c4e8da494d1559aedf795c",
+      "fill": "#221F1F",
+      "backgrounds": [
+        "#FFFFFF"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "bison-canopy.png",
+      "path": "assets/logos/bison-canopy.png",
+      "role": "lockup",
+      "bytes": 82372,
+      "sha256": "cd9b7ad37548bb2cf7db1b673b2834784d5bc6f485c286ec01bb224815e483ad",
+      "fill": "#154734",
+      "backgrounds": [
+        "#FFFFFF",
+        "#DC6B2F",
+        "#A3E635",
+        "#F1F5F9"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "bison-canopy.svg",
+      "path": "assets/logos/bison-canopy.svg",
+      "role": "lockup",
+      "bytes": 21143,
+      "sha256": "9b3a9491794f557e6ee04c0e71c060b0186a221612139448ab00828be911479b",
+      "fill": "#154734",
+      "backgrounds": [
+        "#FFFFFF",
+        "#DC6B2F",
+        "#A3E635",
+        "#F1F5F9"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "bison-pale.png",
+      "path": "assets/logos/bison-pale.png",
+      "role": "lockup",
+      "bytes": 81392,
+      "sha256": "f20aef726f504a17231748354cbc2c5f388d4cce287a70743ee45c69e23ddd9a",
+      "fill": "#F1F5F9",
+      "backgrounds": [
+        "#0F1419"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "bison-pale.svg",
+      "path": "assets/logos/bison-pale.svg",
+      "role": "lockup",
+      "bytes": 21143,
+      "sha256": "ad163f5e9a55d669f2dcc34e6d2966ecae87b871336de955b010daab96820721",
+      "fill": "#F1F5F9",
+      "backgrounds": [
+        "#0F1419"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "bison-terracotta.png",
+      "path": "assets/logos/bison-terracotta.png",
+      "role": "lockup",
+      "bytes": 83025,
+      "sha256": "7695d3c83f602f1715c724da0dc96ffca76f07d718a70115ea19b0209ef16606",
+      "fill": "#DC6B2F",
+      "backgrounds": [
+        "#154734"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "bison-terracotta.svg",
+      "path": "assets/logos/bison-terracotta.svg",
+      "role": "lockup",
+      "bytes": 21143,
+      "sha256": "c49191f2afb70344d99ad75454fe4a65f2e7a0c296a45f8feb76e872c97925d8",
+      "fill": "#DC6B2F",
+      "backgrounds": [
+        "#154734"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "bison-white.png",
+      "path": "assets/logos/bison-white.png",
+      "role": "lockup",
+      "bytes": 58987,
+      "sha256": "6be0e1c9af12e4d205acbcac2a602d89127c1797d7141cbc49a9491221946243",
+      "fill": "#FFFFFF",
+      "backgrounds": [
+        "#154734",
+        "#DC6B2F"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "bison-white.svg",
+      "path": "assets/logos/bison-white.svg",
+      "role": "lockup",
+      "bytes": 21143,
+      "sha256": "726d3e9605a4b8eb065fc574a496572e58887fe752a7f92260b10397041ea6f2",
+      "fill": "#FFFFFF",
+      "backgrounds": [
+        "#154734",
+        "#DC6B2F"
+      ],
+      "source": "Volume 01, page 36 paths with a color treatment from pages 37 or 43"
+    },
+    {
+      "id": "OFL.txt",
+      "path": "assets/fonts/OFL.txt",
+      "role": "license",
+      "bytes": 4495,
+      "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72",
+      "license": "assets/fonts/OFL.txt"
+    },
+    {
+      "id": "SpaceGrotesk-Bold.ttf",
+      "path": "assets/fonts/SpaceGrotesk-Bold.ttf",
+      "role": "font",
+      "bytes": 88200,
+      "sha256": "61cb31f2a97c70995a6bdf4b75589a3ec693e51181cf2abcb1c60cca7eeecc98",
+      "license": "assets/fonts/OFL.txt"
+    },
+    {
+      "id": "SpaceGrotesk-Light.ttf",
+      "path": "assets/fonts/SpaceGrotesk-Light.ttf",
+      "role": "font",
+      "bytes": 88352,
+      "sha256": "1eae3ce216ff6639dc4e34511a5ff2ed2c63a9d4e1481758f209c491fe6f27ef",
+      "license": "assets/fonts/OFL.txt"
+    },
+    {
+      "id": "SpaceGrotesk-Medium.ttf",
+      "path": "assets/fonts/SpaceGrotesk-Medium.ttf",
+      "role": "font",
+      "bytes": 88328,
+      "sha256": "690934b39963f109e6be70593c06d0f5de0f8b8192b7fefd96a2b2b6fcf7e1ec",
+      "license": "assets/fonts/OFL.txt"
+    },
+    {
+      "id": "SpaceGrotesk-Regular.ttf",
+      "path": "assets/fonts/SpaceGrotesk-Regular.ttf",
+      "role": "font",
+      "bytes": 88300,
+      "sha256": "f90e78aea3809417e9bfa11c02bd7ff1f7891440ada702f3d1867b16287cdc38",
+      "license": "assets/fonts/OFL.txt"
+    },
+    {
+      "id": "SpaceGrotesk.ttf",
+      "path": "assets/fonts/SpaceGrotesk.ttf",
+      "role": "font",
+      "bytes": 136676,
+      "sha256": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+      "license": "assets/fonts/OFL.txt"
+    },
+    {
+      "id": "SpaceGrotesk.woff2",
+      "path": "assets/fonts/SpaceGrotesk.woff2",
+      "role": "font",
+      "bytes": 49144,
+      "sha256": "934755418284a4071715a2ac174276c14e00f65e9a1e3b9f326a46f034a6eb62",
+      "license": "assets/fonts/OFL.txt"
+    }
+  ]
+}

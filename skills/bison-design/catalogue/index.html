@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bison Design · Visual library</title>
+<link rel="stylesheet" href="../assets/bison.css">
+<style>
+*{box-sizing:border-box}
+body,h1,h2,p,figure,dd,dl{margin:0}
+.bison{--copy:clamp(16px,1.3vw,22px);--title:clamp(36px,4.6vw,70px);font-size:var(--copy)}
+main{max-width:1760px;margin:auto}a{color:inherit;text-underline-offset:.22em}
+header,.pad{padding-inline:6%}header{display:flex;justify-content:space-between;padding-block:2rem;align-items:center;gap:1em}
+h1,h2{font-size:var(--title);line-height:1.04;letter-spacing:-.025em}
+h1{font-size:var(--copy);font-weight:700;letter-spacing:normal}
+.triptych{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.panel{container-type:inline-size;position:relative;aspect-ratio:4/5;background:#fff;color:var(--canopy)}
+.panel:first-child{background:var(--canopy);color:white}
+.panel:last-child{background:var(--terracotta);color:var(--ink)}
+.sheet{position:absolute;inset:0;padding:9cqw;display:flex;flex-direction:column;align-items:flex-start;font-size:3.7cqw;line-height:1.32;font-weight:500}
+.sheet h2{font-size:11.4cqw;line-height:1;letter-spacing:-.025em}
+small{font-size:inherit}
+.sheet .lockup{width:17cqw;height:auto;display:block}
+.kicker{display:flex;width:100%;justify-content:space-between;align-items:flex-start}
+.word{margin-top:1cqw}
+.mini{margin-top:auto;width:100%;display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid;padding-top:2.8cqw}
+.one h2{margin-top:11cqw}
+.series{width:100%;height:36cqw;display:block;margin-top:7cqw}
+.two{background:var(--pale)}
+.two h2{margin-top:8cqw}
+.strike{height:7cqw;width:2.4cqw;margin-top:1cqw;background:var(--terracotta);position:relative;margin-left:3cqw}
+.strike::after{content:"";position:absolute;top:-2.5cqw;bottom:-2.5cqw;width:2px;left:calc(50% - 1px);background:var(--terracotta)}
+.nums{width:100%;border-collapse:collapse;margin-top:11cqw;font-variant-numeric:tabular-nums}
+.nums th,.nums td{font:inherit;text-align:right;padding:2.2cqw 0;border-bottom:1px solid #839d93}
+.nums th:first-child,.nums td:first-child{text-align:left}
+.nums th,.nums td:last-child{font-weight:700}
+.nums tr:last-child td{border-bottom:none}
+.two .mini{margin-top:auto}
+.three .score{font-size:50cqw;font-weight:700;line-height:.94;letter-spacing:-.03em;margin-left:-2.5cqw;margin-top:3cqw;color:var(--canopy)}
+.three .question{margin-top:3cqw;max-width:20ch}
+.three .kicker{color:var(--ink)}
+.three .answer{margin-top:3.5cqw}
+.pad{margin-top:clamp(48px,7vw,110px)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:4vw}
+.intro p{max-width:50ch}
+.tools{display:flex;gap:16px 28px;flex-wrap:wrap;margin-top:1.4em}
+.marks,.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;margin-top:2em}
+.asset{padding-block:3rem;display:flex;justify-content:center;align-items:center;border:1px solid #839d93}
+.asset img{width:min(45%,118px);height:auto}
+figcaption{padding-top:.7em;font-size:1rem;line-height:1.48}
+.swatches div{height:85px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding-block:3rem;border-top:1px solid var(--canopy);margin-top:2em}
+.pair p{margin-top:.65rem}
+.pair .bison-heading{font-size:calc(var(--title) * var(--bison-pair))}
+.pad:last-child{padding-bottom:4em}
+@media(max-width:810px){.triptych,.intro,.pair{grid-template-columns:1fr}.panel{width:100%;max-width:570px;margin:auto}.marks,.swatches{grid-template-columns:repeat(2,minmax(0,1fr))}.asset{padding-block:2rem}header{flex-wrap:wrap;padding-block:1.35rem}}
+</style>
+</head>
+<body class="bison">
+<main>
+<header><h1>Bison Design &nbsp; / &nbsp; Visual library</h1><a href="../assets/example.html">Open the interactive study</a></header>
+<section class="triptych" aria-label="Three compositions for the same fictional data">
+<article class="panel one"><div class="sheet">
+<div class="kicker"><img class="lockup" src="../assets/logos/bison-white.svg" alt="Bison Financial Solutions"><span class="word">Chart study &nbsp; / &nbsp; 01</span></div>
+<h2>Read the<br>range.</h2>
+<svg class="series" viewBox="0 0 410 180" role="img" aria-label="Twelve fictional high and low bars, from a low of 94 to a high of 118">
+<path d="M0 6H410M0 174H410" stroke="#DC6B2F" stroke-width="2" stroke-dasharray="6 4"/>
+<g fill="#67C08B">
+<rect x="0" y="97" width="23" height="35" rx="2"/><rect x="35" y="125" width="23" height="49" rx="2"/>
+<rect x="70" y="97" width="23" height="49" rx="2"/><rect x="105" y="69" width="23" height="42" rx="2"/>
+<rect x="140" y="48" width="23" height="28" rx="2"/><rect x="175" y="62" width="23" height="28" rx="2"/>
+<rect x="210" y="83" width="23" height="42" rx="2"/><rect x="245" y="55" width="23" height="49" rx="2"/>
+<rect x="280" y="27" width="23" height="42" rx="2"/><rect x="315" y="6" width="23" height="35" rx="2"/>
+<rect x="350" y="20" width="23" height="35" rx="2"/><rect x="385" y="34" width="23" height="28" rx="2"/>
+</g></svg>
+<p class="mini"><span>12 sessions</span><span>Fictional prices</span></p>
+</div></article>
+<article class="panel two"><div class="sheet">
+<div class="kicker"><span class="word">Field notes &nbsp; / &nbsp; 02</span><span class="strike" aria-hidden="true"></span></div>
+<h2>One high.<br>Three ranges.</h2>
+<table class="nums" aria-label="Fictional periods compared">
+<thead><tr><th>Sessions</th><th>High</th><th>Low</th><th>Range</th></tr></thead>
+<tbody><tr><td>4</td><td>118</td><td>109</td><td>9</td></tr><tr><td>8</td><td>118</td><td>101</td><td>17</td></tr><tr><td>12</td><td>118</td><td>94</td><td>24</td></tr></tbody>
+</table>
+<p class="mini"><span>High − low</span><span>Fictional prices</span></p>
+</div></article>
+<article class="panel three"><div class="sheet">
+<div class="kicker"><span class="word">Range change &nbsp; / &nbsp; 03</span><span class="word">Fictional prices</span></div>
+<div class="score">15</div>
+<h2 class="question">points<br>wider.</h2>
+<p class="answer">The high held at 118.<br>The low moved from 109 to 94.</p>
+<p class="mini"><span>4 to 12 sessions</span><span>24 − 9 = 15</span></p>
+</div></article>
+</section>
+<section class="pad intro"><h2>One lesson.<br>Three ways in.</h2><div><p>Let a visitor change the time window. Give a reader all three calculations. Start a campaign with the difference between the two ranges. The evidence stays the same.</p>
+<nav class="tools"><a href="../assets/example.html">Try the study</a><a href="../references/art-direction.md">Read the method</a></nav></div>
+</section>
+<section class="pad"><h2>Full logo artwork</h2>
+<div class="marks">
+<figure><div class="asset"><img src="../assets/logos/bison-canopy.svg" alt="Bison Financial Solutions in green"></div><figcaption>Canopy on white<br><a href="../assets/logos/bison-canopy.svg" download>SVG</a> &nbsp; <a href="../assets/logos/bison-canopy.png" download>PNG</a></figcaption></figure>
+<figure><div class="asset bison-on-green"><img src="../assets/logos/bison-white.svg" alt="Bison Financial Solutions in white"></div><figcaption>White on canopy<br><a href="../assets/logos/bison-white.svg" download>SVG</a> &nbsp; <a href="../assets/logos/bison-white.png" download>PNG</a></figcaption></figure>
+<figure><div class="asset bison-on-green"><img src="../assets/logos/bison-terracotta.svg" alt="Bison Financial Solutions in orange"></div><figcaption>Terracotta on canopy<br><a href="../assets/logos/bison-terracotta.svg" download>SVG</a> &nbsp; <a href="../assets/logos/bison-terracotta.png" download>PNG</a></figcaption></figure>
+<figure><div class="asset"><img src="../assets/logos/bison-black.svg" alt="Bison Financial Solutions in near black"></div><figcaption>Black on white<br><a href="../assets/logos/bison-black.svg" download>SVG</a> &nbsp; <a href="../assets/logos/bison-black.png" download>PNG</a></figcaption></figure>
+<figure><div class="asset" style="background:var(--ink)"><img src="../assets/logos/bison-pale.svg" alt="Bison Financial Solutions in pale grey"></div><figcaption>Pale on ink<br><a href="../assets/logos/bison-pale.svg" download>SVG</a> &nbsp; <a href="../assets/logos/bison-pale.png" download>PNG</a></figcaption></figure>
+</div>
+</section>
+<section class="pad"><h2>Color values</h2>
+<div class="swatches">
+<figure><div style="background:var(--canopy)"></div><figcaption>Deep Canopy<br>#154734</figcaption></figure>
+<figure><div style="background:var(--terracotta)"></div><figcaption>Warm Terracotta<br>#DC6B2F</figcaption></figure>
+<figure><div style="background:var(--sprout)"></div><figcaption>Fresh Sprout<br>#67C08B</figcaption></figure>
+<figure><div style="background:var(--lime)"></div><figcaption>Lime<br>#A3E635</figcaption></figure>
+<figure><div style="background:var(--ink)"></div><figcaption>Ink<br>#0F1419</figcaption></figure>
+<figure><div style="background:var(--pale)"></div><figcaption>Pale<br>#F1F5F9</figcaption></figure>
+</div>
+<nav class="tools"><a href="../assets/tokens.json">Brand values</a><a href="../assets/bison.tokens.json">DTCG colors</a><a href="../assets/bison.css">CSS</a></nav>
+</section>
+<section class="pad"><h2>Two reading directions</h2>
+<div class="pair bison-paired">
+<div lang="en" dir="ltr"><h3 class="bison-heading">Compare periods</h3><p class="bison-copy">The high was 118 in all three periods.</p></div>
+<div lang="fa" dir="rtl"><h3 class="bison-heading">مقایسه‌ی بازه‌ها</h3><p class="bison-copy">بالاترین قیمت در هر سه بازه ۱۱۸ بود.</p></div>
+</div>
+<p>Persian layout proof with a system fallback. Supply licensed Peyda for the final design.</p>
+<nav class="tools"><a href="../references/identity.md">Production guidance</a><a href="../references/persian.md">Persian guidance</a><a href="../assets/fonts/OFL.txt">Font license</a></nav>
+</section>
+</main>
+</body>
+</html>

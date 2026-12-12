@@ -1,0 +1,19 @@
+{
+  "landing":["web","art-direction","voice"],
+  "product":["product","web"],
+  "document":["documents","art-direction","voice"],
+  "pdf":["documents","art-direction","voice"],
+  "deck":["documents","art-direction","voice"],
+  "social":["campaigns","art-direction","voice"],
+  "paid":["campaigns","art-direction","web","voice"],
+  "banner":["campaigns","art-direction"],
+  "thumbnail":["campaigns","art-direction"],
+  "photo":["media","art-direction"],
+  "motion":["media","art-direction"],
+  "email":["messages","voice"],
+  "support":["messages","voice"],
+  "copy":["voice","messages"],
+  "handoff":["handoff"],
+  "figma":["handoff","product"],
+  "audit":["art-direction","voice"]
+}

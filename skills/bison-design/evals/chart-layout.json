@@ -1,0 +1,14 @@
+{
+  "description": "Left study panel of the 1440 by 600 gallery preview",
+  "canvas": [480,600],
+  "logo": {"id":"bison-white.svg","rect":[43.2,43.2,81.6,83.96],"background":"#154734","clearanceB":2},
+  "occupied": [[275,43,162,32],[43,177,309,112],[43,320,394,173],[43,516,394,41]],
+  "text": [{"foreground":"#FFFFFF","background":"#154734","sizePx":17.76,"weight":500}],
+  "typeSizes": [17.76,54.72],
+  "weights": [500,700],
+  "directions": [
+    {"focus":"bar chart","composition":"open plot","action":"explore a period"},
+    {"focus":"aligned values","composition":"comparison table","action":"check the difference"},
+    {"focus":"change of 15","composition":"display figure","action":"trace the lower bound"}
+  ]
+}

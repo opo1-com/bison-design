@@ -1,0 +1,17 @@
+{
+  "source": "Bison Financial Solutions, Volume 01, November 2026",
+  "edition": "public",
+  "sections": [
+    {"pages":[1,1],"subject":"Cover and full lockup","file":"references/identity.md"},
+    {"pages":[2,22],"status":"withheld"},
+    {"pages":[23,29],"subject":"Public writing applications only","file":"references/voice.md"},
+    {"pages":[30,33],"status":"withheld"},
+    {"pages":[34,39],"subject":"Artwork, construction, clear space and exclusions","file":"references/identity.md"},
+    {"pages":[40,43],"subject":"Palette, proportions, ramps and secondary colors","file":"assets/tokens.json"},
+    {"pages":[44,48],"subject":"English type hierarchy","file":"references/identity.md"},
+    {"pages":[49,52],"subject":"Persian type hierarchy","file":"references/identity.md"},
+    {"pages":[53,55],"subject":"Grid and direction","file":"references/persian.md"},
+    {"pages":[56,57],"subject":"Centering, misuse and optical pairing","file":"references/identity.md"},
+    {"pages":[58,58],"status":"closing page"}
+  ]
+}

@@ -1,0 +1,68 @@
+/* Bison Financial Solutions · Volume 01. Apply .bison to the brand root.
+   Load licensed Peyda faces separately for Persian production. */
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("./fonts/SpaceGrotesk.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+.bison {
+  --canopy: #154734;
+  --terracotta: #dc6b2f;
+  --sprout: #67c08b;
+  --lime: #a3e635;
+  --ink: #0f1419;
+  --pale: #f1f5f9;
+  --paper: #fff;
+  --english: "Space Grotesk", Arial, sans-serif;
+  --persian: Peyda, Tahoma, sans-serif;
+  --bison-title: clamp(3rem, 7vw, 7rem);
+  --bison-copy: 1.125rem;
+  --bison-label: 1rem;
+  --bison-pair: 1;
+  font: 400 var(--bison-copy)/1.55 var(--english);
+  color: var(--canopy);
+  background: var(--paper);
+  text-align: start;
+  font-synthesis: none;
+}
+.bison :where(button, input, textarea, select) { font: inherit; color: inherit; }
+.bison :where(.bison-heading, .bison-copy, .bison-label) { margin: 0; }
+.bison .bison-heading {
+  font-size: calc(var(--bison-title) * var(--bison-pair));
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -.025em;
+}
+.bison .bison-copy { font-size: calc(var(--bison-copy) * var(--bison-pair)); font-weight: 400; }
+.bison .bison-label { font-size: calc(var(--bison-label) * var(--bison-pair)); font-weight: 500; line-height: 1.4; }
+.bison .bison-figures { font-variant-numeric: lining-nums tabular-nums; }
+.bison:lang(fa), .bison [lang|="fa"] {
+  font-family: var(--persian); text-align: right; line-height: 1.8; letter-spacing: normal;
+}
+.bison .bison-paired:lang(fa), .bison .bison-paired [lang|="fa"] { --bison-pair: .94; }
+.bison .bison-heading:lang(fa) { line-height: 1.38; letter-spacing: normal; }
+.bison .bison-label:lang(fa) { line-height: 1.65; }
+.bison [lang|="en"] { --bison-pair: 1; font-family: var(--english); text-align: left; }
+.bison .bison-on-green { background: var(--canopy); color: var(--paper); }
+.bison .bison-on-orange { background: var(--terracotta); color: var(--ink); }
+.bison .bison-lockup {
+  --bison-clear: .5;
+  display: block;
+  box-sizing: content-box;
+  width: var(--bison-logo-width, 5rem);
+  height: auto;
+  padding: calc(var(--bison-logo-width, 5rem) * var(--bison-clear));
+  flex: none;
+}
+.bison .bison-lockup.compact { --bison-clear: .25; }
+.bison :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+/* Static faces keep document exports selectable in common print engines. */
+@media print {
+  @font-face { font-family: "Bison Print"; src: url("./fonts/SpaceGrotesk-Regular.ttf") format("truetype"); font-weight: 400; }
+  @font-face { font-family: "Bison Print"; src: url("./fonts/SpaceGrotesk-Medium.ttf") format("truetype"); font-weight: 500; }
+  @font-face { font-family: "Bison Print"; src: url("./fonts/SpaceGrotesk-Bold.ttf") format("truetype"); font-weight: 700; }
+  .bison { --english: "Bison Print", "Space Grotesk", Arial, sans-serif; }
+}
