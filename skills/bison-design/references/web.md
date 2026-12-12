@@ -9,6 +9,8 @@ Start with the actual traffic source, audience and one next action. Read the hea
 - Decide which visitor question remains unanswered. Build the next section around it. Stop when the reader can decide. Typical useful material includes an excerpt, what access includes, evidence, limitations and a single next step. Do not add empty social proof or an FAQ by default.
 - For an action on terracotta use #0F1419 lettering. Put body copy on canopy in white or on white in canopy. Make links and selected states distinguishable beyond color.
 
+For an original landing page, use the [studio process](studio.md) to choose the main visual. Plan how the subject, headline and action relate at both phone and desktop widths.
+
 ## Implement and inspect
 
 Copy only needed assets. The CSS expects matching relative font paths. Use real headings, labeled controls, keyboard navigation and visible focus. Keep essential content available when motion or scripting is unavailable. Verify the measured typeface, logo clearance and descriptor at the final size. Use stable media dimensions. Check small mobile, intermediate tablet and wide layouts, plus enlarged text. Give a form loading, failure, validation and success behavior appropriate to the actual integration. A mock submission must say it is a demonstration.

@@ -9,6 +9,8 @@ First read the artifact at its real size without the rationale. Write the most l
 - Compare two other ways of showing the same idea. What improves besides taste? Check legibility, the time required to understand the action and the possibility of misreading a financial number.
 - Check the visual against the last approved pieces when available. Repeating a useful editorial series is fine. An accidental template should be challenged.
 
+For a local web page capture a [browser proof](proof.md) and inspect the actual images. For an original piece use [studio practice](studio.md) to compare alternatives.
+
 ## Verifiable checks
 
 | Area | Inspect |

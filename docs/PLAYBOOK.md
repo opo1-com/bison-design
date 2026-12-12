@@ -23,3 +23,11 @@ The question is how a time window changes a measured price range. The high is th
 **Critique.** Compare the attached render with Bison Design. Identify the first thing a reader notices, what they can verify and where the page could belong to any brand. Give me three edits tied to visible details. Separate factual or accessibility errors from creative preferences. Apply the strongest fix and show the result at the original size.
 
 **Designer handoff.** Turn the approved piece into a small reusable component. Preserve editable text, color roles and the whole logo. Show normal, long-string, empty and Persian versions where applicable. List what comes from the brand and which choices are proposed for this component. Do not declare it an approved platform pattern.
+
+## Give the agent a reason to change direction
+
+Attach the previous piece when commissioning a new campaign. Identify one aspect to preserve and one to change.
+
+> Our previous campaign led with a large heading beside a tilted worksheet. Keep the direct teaching tone. For this one, start from the reader's action. Draw three small studies with different silhouettes. At least one should let the visitor do a real part of the lesson. Compare the strongest with the previous page at phone size. Build the winner, test its main action and send the revised render, with one specific reason for the choice.
+
+[The climb back](../skills/bison-design/catalogue/climb.html) uses a single landscape to frame a question and connect it to a live control. Open the local file after extracting the archive. The trail is an illustration. The formula gives the exact relationship before rounding. For a different brief, reuse the practice of linking a visual to a task. Develop an original subject.

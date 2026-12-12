@@ -22,7 +22,9 @@
   "assets/logos/bison-white.png",
   "assets/logos/bison-white.svg",
   "assets/tokens.json",
+  "catalogue/climb.html",
   "catalogue/index.html",
+  "catalogue/ridge.js",
   "evals/chart-layout.json",
   "evals/prompts.md",
   "references/art-direction.md",
@@ -34,7 +36,9 @@
   "references/messages.md",
   "references/persian.md",
   "references/product.md",
+  "references/proof.md",
   "references/review.md",
+  "references/studio.md",
   "references/voice.md",
   "references/web.md",
   "registry/assets.json",
@@ -42,6 +46,7 @@
   "registry/routes.json",
   "release.json",
   "scripts/context.mjs",
+  "scripts/proof.cjs",
   "scripts/review.mjs",
   "scripts/verify.mjs"
 ]

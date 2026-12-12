@@ -26,13 +26,21 @@ typography:
 
 # Bison Financial Solutions
 
-Public field guide, v1.1.0. Use this document when an agent can read only one link. Work within the user's brief. The [full skill](https://github.com/opo1-com/bison-design/blob/main/skills/bison-design/SKILL.md) has additional routes. If your environment cannot retrieve a file, say so and request the kit or exact asset. Do not invent a logo, custom font or product screenshot.
+Public field guide, v1.2.0. Use this document when an agent can read only one link. Work within the user's brief. The [full skill](https://github.com/opo1-com/bison-design/blob/main/skills/bison-design/SKILL.md) has additional routes. If your environment cannot retrieve a file, say so and request the kit or exact asset. Do not invent a logo, custom font or product screenshot.
 
 ## Overview
 
 Make one useful idea visible. Before designing a landing page or campaign, restate the reader's question and identify the evidence you can actually show. Consider three genuinely different compositions. Hold the facts constant. Change how the reader discovers the point. Use the strongest direction and adapt it to the requested placement.
 
 For instance, if the same high of 118 holds across three fictional periods, put the numbers in aligned rows in a PDF, let visitors change the window on the web or reveal the changing low across social frames. This is an exercise. For a new brief, begin with its own evidence. A real person, an observed process or a single annotated object may do the job better than a chart.
+
+## How to make the design specific
+
+Sketch different silhouettes before looking at the sample layouts. Change how the reader discovers the answer. Include a direction beyond the obvious headline and image split. Look at the last comparable piece if available. When both the focal object and reading order recur, test an alternative. Keep intentional continuity for a series.
+
+Draw the hardest element first at actual size. Compare a thumbnail and a phone crop. Remove the logo temporarily. Could the piece sell another company's offer unchanged? Change the visual argument if so. Restore the entire logo, build the real action, inspect the export and revise the largest visible weakness. Include a proof when possible. Treat external style advice as a critique. Protect the original Bison assets and type.
+
+See [studio practice](https://raw.githubusercontent.com/opo1-com/bison-design/main/skills/bison-design/references/studio.md) and [web checks](https://raw.githubusercontent.com/opo1-com/bison-design/main/skills/bison-design/references/proof.md). An illustration can explain distance, a measured chart can show quantity, and a verified capture can show a product. Select the evidence that fits the brief.
 
 ## Colors
 

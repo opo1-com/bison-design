@@ -21,7 +21,7 @@ for(const entry of Object.values(tokens.colors.primary))assert(design.includes('
 for(const file of actual){
   assert(!/\.pdf$/i.test(file)||file==='docs/chart-study.pdf','Only the synthetic sample PDF belongs in this edition');
   assert(!/(?:^|\/)(?:\.env|restricted|private|brandbook|node_modules)(?:[./_-]|$)/i.test(file));
-  if(!/\.(md|html|json|css|yaml|mjs|py|svg)$/.test(file))continue;
+  if(!/\.(md|html|json|css|yaml|mjs|js|cjs|py|svg)$/.test(file))continue;
   const text=read(file);
   assert(!/(?:\/Users\/[^/]+\/|-----BEGIN [A-Z ]*PRIVATE KEY-----|gh[pousr]_[a-zA-Z0-9]{24,})/.test(text),file);
   if(!file.endsWith('.md'))continue;

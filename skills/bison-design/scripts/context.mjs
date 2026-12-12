@@ -11,6 +11,7 @@ const notes = ['identity',...routes[route],...(lang==='en'?[]:['persian']),'revi
 const paths = ['SKILL.md', ...new Set(notes.map(n=>'references/'+n+'.md')), 'registry/assets.json','assets/tokens.json'];
 if (['landing','product','document','pdf','deck'].includes(route)) paths.push('assets/example.html','assets/bison.css');
 if (!['email','support','copy'].includes(route)) paths.push('catalogue/index.html');
+if (route==='landing') paths.push('catalogue/climb.html','catalogue/ridge.js');
 for(const rel of paths){
   const file=fileURLToPath(new URL(rel,root));
   if (!existsSync(file)) throw Error('Missing '+rel);

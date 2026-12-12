@@ -16,6 +16,7 @@
     "docs/SETUP.md",
     "docs/VERIFICATION.md",
     "docs/chart-study.pdf",
+    "docs/climb.png",
     "docs/directions.png",
     "scripts/generate.mjs",
     "scripts/install.mjs",
@@ -44,7 +45,9 @@
     "skills/bison-design/assets/logos/bison-white.png",
     "skills/bison-design/assets/logos/bison-white.svg",
     "skills/bison-design/assets/tokens.json",
+    "skills/bison-design/catalogue/climb.html",
     "skills/bison-design/catalogue/index.html",
+    "skills/bison-design/catalogue/ridge.js",
     "skills/bison-design/evals/chart-layout.json",
     "skills/bison-design/evals/prompts.md",
     "skills/bison-design/references/art-direction.md",
@@ -56,7 +59,9 @@
     "skills/bison-design/references/messages.md",
     "skills/bison-design/references/persian.md",
     "skills/bison-design/references/product.md",
+    "skills/bison-design/references/proof.md",
     "skills/bison-design/references/review.md",
+    "skills/bison-design/references/studio.md",
     "skills/bison-design/references/voice.md",
     "skills/bison-design/references/web.md",
     "skills/bison-design/registry/assets.json",
@@ -65,8 +70,10 @@
     "skills/bison-design/registry/routes.json",
     "skills/bison-design/release.json",
     "skills/bison-design/scripts/context.mjs",
+    "skills/bison-design/scripts/proof.cjs",
     "skills/bison-design/scripts/review.mjs",
     "skills/bison-design/scripts/verify.mjs",
-    "tests/design.test.mjs"
+    "tests/design.test.mjs",
+    "tests/proof.test.mjs"
   ]
 }

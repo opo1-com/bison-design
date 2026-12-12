@@ -23,7 +23,7 @@ These are published accounts of individual teams. They are useful design precede
 
 | Project | Use | Boundary |
 |---|---|---|
-| [Impeccable](https://github.com/pbakaus/impeccable) | Separate a visual critique from technical checks. Ask for a focused review of one section and a ranked list of visible problems. | No hooks, installer, design catalog or generic style detection. The brand's real typeface remains authoritative. |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Separate a visual critique from technical checks. Ask for a focused review of one section and a ranked list of visible problems. | The optional source detector was tested separately. Preserve approved ramps, inspect the render and keep Bison’s typography. No hooks are installed. |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | Make reference choices explicit, assign imagery a concrete role and inspect the real browser render. | Some projects need no photography or animated introduction. PDFs and dense charts have their own constraints. |
 | [Anthropic Frontend Design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | Commit to a subject-specific idea and deliberate type hierarchy. | Never replace prescribed assets to appear more distinctive. |
 | [Google Labs DESIGN.md](https://github.com/google-labs-code/design.md) | Pair a compact in-file token summary with human design reasoning. | [DESIGN.md](../DESIGN.md) is the one-link entry. Full print values, RTL and exceptions remain in the portable skill. No product-specific import certification is implied. |
@@ -44,3 +44,11 @@ Use two or three genuinely different treatments for the same real brief. Keep th
 Agree on a primary outcome before comparing variants. For a lesson, a useful measure is whether a reader can correctly explain what changed. For a registration page, completed eligible registrations can matter more than button clicks. Record device, direction, language, completion, serious misunderstandings and the evidence that justified retaining the design. Do not claim a winner from a visual critique or a tiny convenience sample. Keep a small library of successful and rejected examples with dates and reasons.
 
 The designer's judgment is especially important at the beginning and end. Select a meaningful problem, then inspect whether the real output explains it faithfully. The middle work of variants, responsive composition, export checks and repeatable calculations is well suited to an agent.
+
+## Practical result from a second review
+
+A trial used the [Impeccable detector](https://github.com/pbakaus/impeccable) at version 4.13.11 against the existing chart exercise. A local source scan produced four flags. Two proposed color exceptions were already part of the book's numbered ramps (#839D93 and #C8E9D5). The outer section delegated horizontal spacing to an inner wrapper. A repeating background drew the chart's grid. Changing the approved colors or deleting those lines to improve a detector result would have made this a worse test. Review the actual artifact before acting.
+
+The [Taste Skill](https://github.com/Leonxlnx/taste-skill) emphasis on browser review is useful. We kept the browser test separate from the design style. No requirement for entrance motion, photographic imagery or a fixed section height is added to Bison. A good printable report and a good web page should still make different compositional choices.
+
+In a limited independent test, two agents given the same fictional workshop brief chose a worksheet and pencil next to a headline on a green field. The revision made the chart labels clearer, but reinforced a common arrangement. The [new comparison step](../skills/bison-design/references/studio.md) therefore asks the designer to test a competing reading order before choosing. These are individual trials and do not quantify creative quality or predict a conversion improvement.

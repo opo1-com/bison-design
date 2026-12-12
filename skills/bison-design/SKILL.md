@@ -2,7 +2,7 @@
 name: bison-design
 description: Create, redesign, write or review Bison Financial Solutions (Bison, BISON, بایسون) landing pages, product UI, PDF reports, decks, campaigns, ads, images, video, email, social and brand copy in English or Persian. Use for requests like “make a Bison landing page” and “a PDF for bison”. Skip unrelated wildlife, software or other companies.
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Bison Financial Solutions
@@ -13,9 +13,9 @@ Start from the user's brief. Apply the identity to the requested format, even if
 
 1. Identify the reader, the action, the specific thing they need to understand and the evidence supplied. Keep unknown facts visible. Use clearly fictional data for an illustration. Never invent a service, testimonial, price, trading result, license, partnership or authorization.
 2. For visual work read [identity](references/identity.md). For words read [voice](references/voice.md). Use [Persian and bilingual guidance](references/persian.md) when relevant. Preserve other brands' identities in partnership work.
-3. Choose the closest route below. For a campaign, landing page or cover, use [art direction](references/art-direction.md) to develop distinct concepts. Pick a direction based on evidence and the intended action. Reuse an approved concept for routine adaptations.
+3. Choose the closest route below. For a new campaign, landing page or cover, follow [studio practice](references/studio.md) and [art direction](references/art-direction.md). Compare with recent work when available. Sketch different silhouettes, including an alternative to the obvious split hero. Develop the hardest visual first and choose by what the audience can see and do at thumbnail and reading sizes. Reuse an approved concept for routine adaptations.
 4. Use the actual [assets](registry/assets.json), [tokens](assets/tokens.json) and [CSS](assets/bison.css). Start from a composition suited to this story. The [gallery](catalogue/index.html) and [chart study](assets/example.html) are working examples, never the required layout.
-5. Inspect the rendered work with the [review guide](references/review.md). Return the requested artifact, useful editable source, any material substitutions and checks actually run. Keep drafts local unless the user requests publication.
+5. Inspect the actual output with the [review guide](references/review.md). For websites see [browser proof](references/proof.md). Fix the largest visible issue and check the new render against the first. Return the requested artifact, useful editable source, any material substitutions and checks actually run. Keep drafts local unless the user requests publication.
 
 ## Pick a route
 

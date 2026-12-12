@@ -2,6 +2,8 @@
 
 This is a working method derived from the brand, not a new chapter of the book. Use the smallest useful pass. A caption edit seldom needs a new concept. A campaign opener usually does.
 
+For a new design see [studio practice](studio.md) for thumbnail selection, custom artwork and the second render.
+
 ## Try the idea before styling it
 
 Write the one useful observation a reader will leave with. Name the object that makes it credible. For example, “The high remained 118 across all three periods” can be seen on the chart. “Take control of your financial future” could sit on a hundred unrelated websites.
